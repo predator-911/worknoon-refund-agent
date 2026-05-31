@@ -1,0 +1,2 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+* { box-sizing: border-box; } body { color: #14291f; background: #f8f7f2; } ::selection { background: #d8eee2; }
